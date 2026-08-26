@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.venv/
+*.pyc
+data/*.csv
+outputs/test_predictions_and_deal_flags.csv

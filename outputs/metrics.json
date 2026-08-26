@@ -1,0 +1,22 @@
+{
+  "source_rows": 78630,
+  "missing_price_rows": 1621,
+  "exact_duplicates_removed": 13046,
+  "invalid_rows_removed": 96,
+  "analysis_rows": 63867,
+  "auction_rating_missing_pct": 96.0433400660748,
+  "unique_brands": 80,
+  "unique_model_families_before_capping": 462,
+  "train_rows": 51093,
+  "test_rows": 12774,
+  "baseline_median_pkr": 3075000.0,
+  "baseline_mae_pkr": 2787706.5132299983,
+  "model_mae_pkr": 398924.83198851685,
+  "model_rmse_pkr": 1616960.4258686244,
+  "model_median_absolute_error_pkr": 170244.93011072936,
+  "model_r2": 0.9354389258009528,
+  "median_absolute_percentage_error": 6.055213217064526,
+  "predictions_within_20_pct": 88.42962267105057,
+  "mae_improvement_pct": 85.68985543868104,
+  "candidate_deals_in_test": 588
+}
